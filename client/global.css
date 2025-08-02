@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Clean Professional Light Theme */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Professional Blue Primary */
+    --primary: 221 83% 53%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 221 83% 53%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221 83% 53%;
+
+    --radius: 0.75rem;
+
+    /* CivicTrack Professional Palette */
+    /* Primary Blue - Professional Sky Blue */
+    --civic-blue-50: 220 100% 97%;
+    --civic-blue-100: 220 100% 94%;
+    --civic-blue-200: 220 100% 87%;
+    --civic-blue-300: 220 100% 78%;
+    --civic-blue-400: 221 83% 65%;
+    --civic-blue-500: 221 83% 53%; /* Primary Professional Blue */
+    --civic-blue-600: 221 83% 43%;
+    --civic-blue-700: 221 83% 33%;
+    --civic-blue-800: 221 83% 25%;
+    --civic-blue-900: 221 83% 17%;
+
+    /* Success Green */
+    --civic-green-50: 142 76% 96%;
+    --civic-green-100: 142 76% 91%;
+    --civic-green-200: 142 76% 81%;
+    --civic-green-300: 142 76% 71%;
+    --civic-green-400: 142 76% 61%;
+    --civic-green-500: 142 76% 51%; /* Success Green */
+    --civic-green-600: 142 76% 41%;
+    --civic-green-700: 142 76% 31%;
+    --civic-green-800: 142 76% 21%;
+    --civic-green-900: 142 76% 11%;
+
+    /* Warning Orange */
+    --civic-orange-50: 43 100% 96%;
+    --civic-orange-100: 43 100% 91%;
+    --civic-orange-200: 43 100% 81%;
+    --civic-orange-300: 43 100% 71%;
+    --civic-orange-400: 43 100% 61%;
+    --civic-orange-500: 43 100% 51%; /* Warning Orange */
+    --civic-orange-600: 43 100% 41%;
+    --civic-orange-700: 43 100% 31%;
+    --civic-orange-800: 43 100% 21%;
+    --civic-orange-900: 43 100% 11%;
+
+    /* Error Red */
+    --civic-red-50: 0 86% 96%;
+    --civic-red-100: 0 86% 91%;
+    --civic-red-200: 0 86% 81%;
+    --civic-red-300: 0 86% 71%;
+    --civic-red-400: 0 86% 61%;
+    --civic-red-500: 0 86% 51%; /* Error Red */
+    --civic-red-600: 0 86% 41%;
+    --civic-red-700: 0 86% 31%;
+    --civic-red-800: 0 86% 21%;
+    --civic-red-900: 0 86% 11%;
+
+    /* Professional Greys */
+    --civic-grey-50: 210 20% 98%;
+    --civic-grey-100: 210 20% 95%;
+    --civic-grey-200: 210 20% 89%;
+    --civic-grey-300: 210 20% 78%;
+    --civic-grey-400: 210 20% 62%;
+    --civic-grey-500: 210 20% 46%;
+    --civic-grey-600: 210 20% 32%;
+    --civic-grey-700: 210 20% 23%;
+    --civic-grey-800: 210 20% 18%;
+    --civic-grey-900: 210 20% 12%;
+
+    /* Status Colors */
+    --status-reported: 221 83% 53%; /* Professional Blue */
+    --status-progress: 43 100% 51%; /* Warning Orange */
+    --status-resolved: 142 76% 51%; /* Success Green */
+    --status-flagged: 0 86% 51%; /* Error Red */
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 221 83% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #fafafa 0%, #f5f7fa 100%);
+  }
+
+  .font-display {
+    font-family: 'Poppins', system-ui, sans-serif;
+  }
+
+  /* Clean professional shadows */
+  .shadow-soft {
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  }
+
+  .shadow-medium {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+
+  .shadow-large {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .shadow-xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  /* Smooth hover transitions */
+  .hover-lift {
+    transition: all 0.3s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  /* Clean animations */
+  .fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .slide-up {
+    animation: slideUp 0.6s ease-out;
+  }
+
+  .scale-in {
+    animation: scaleIn 0.4s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { 
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from { 
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to { 
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Gradient backgrounds */
+  .gradient-primary {
+    background: linear-gradient(135deg, theme('colors.civic.blue.500') 0%, theme('colors.civic.blue.600') 100%);
+  }
+
+  .gradient-success {
+    background: linear-gradient(135deg, theme('colors.civic.green.500') 0%, theme('colors.civic.green.600') 100%);
+  }
+
+  .gradient-warning {
+    background: linear-gradient(135deg, theme('colors.civic.orange.500') 0%, theme('colors.civic.orange.600') 100%);
+  }
+
+  .gradient-danger {
+    background: linear-gradient(135deg, theme('colors.civic.red.500') 0%, theme('colors.civic.red.600') 100%);
+  }
+
+  /* Professional card styles */
+  .card-professional {
+    @apply bg-white rounded-xl shadow-medium border border-civic-grey-200 hover-lift;
+  }
+
+  /* Status indicators */
+  .status-dot {
+    @apply w-2 h-2 rounded-full;
+  }
+
+  .status-dot.reported { @apply bg-civic-blue-500; }
+  .status-dot.progress { @apply bg-civic-orange-500; }
+  .status-dot.resolved { @apply bg-civic-green-500; }
+  .status-dot.flagged { @apply bg-civic-red-500; }
+}
+
+/* Custom scrollbar - clean style */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: theme('colors.civic.grey.100');
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme('colors.civic.grey.400');
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.civic.grey.500');
+}
